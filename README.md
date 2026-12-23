@@ -157,6 +157,10 @@ The deployed chat chain (Gemini, then OpenRouter) is checked only by spot turns 
 
 It covers English and Hinglish in roman script, not Devanagari or other Indian languages, and its crisis lines are for India only. The spend counter prices Gemini's free tier at OpenRouter's list price, so the $5 cap trips early. There's no booking, no accounts and no memory across conversations. A real provider directory and booking would plug in behind the `Catalogue` port.
 
+## code of conduct
+
+Everyone taking part in this project follows the [code of conduct](CODE_OF_CONDUCT.md), which also says how to report a problem.
+
 ## license
 
 MIT, see [LICENSE](LICENSE).
